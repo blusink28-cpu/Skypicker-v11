@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "skypicker",
+  "version": "1.0.0",
+  "name": "Sky Picker",
+  "description": "Press Right Shift to choose your sky. Client-side.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.skypicker.SkyPicker"] },
+  "mixins": ["skypicker.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": "~26.1", "java": ">=25", "fabric-api": "*" }
+}
